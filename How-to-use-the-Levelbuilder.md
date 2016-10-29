@@ -13,7 +13,9 @@
 The levelbuilder has 3 modes which can beselected with the menubar.
 ### The Gameobject Mode
 The first mode _**Gameobject Mode**_ opens a sidebar were you can set the item for the field you clicked last.
-You first have to select a item type and the customize it if you want with some custom code.
+You first have to select a Gameobject type.
+After this you will see multiple default values you can edit to customize the mob.
+You can also customize it with some custom code if you want.
 In the exported version this code will be called like this:
 
 `gameObject.CustomCode`
@@ -22,8 +24,8 @@ After you edited everything **DO NOT FORGET TO CLICK THE SAVE BUTTON!**
 ### The Mob Mode
 The secound mode _**Mob Mode**_ opens a sidebar were you can set the mob for the field you clicked last.
 You first have to select a mob type.
-After this you will se multiple default values you can edit to customize the mob.
-you can also customize it with some custom code if you want.
+After this you will see multiple default values you can edit to customize the mob.
+You can also customize it with some custom code if you want.
 In the exported version this code will be called like this:
 
 `gameObject.CustomCode`
